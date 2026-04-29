@@ -1,0 +1,13 @@
+{
+  "name": "js-lab",
+  "version": "1.0.0",
+  "description": "Laboratorio didattico su design pattern e tecniche backend in JavaScript e TypeScript.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1",
+    "typescript": "^5.7.2"
+  }
+}
